@@ -1,0 +1,70 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&display=swap");
+
+:root {
+  --teal: #129e90;
+  --teal-deep: #0c7d72;
+  --ink: #16302c;
+  --muted: #3f5652;
+  --mint: #e7f4f0;
+  --white: #ffffff;
+  --line: rgba(18, 120, 110, 0.16);
+  --font: "Manrope", system-ui, sans-serif;
+  font-family: var(--font);
+  color: var(--ink);
+  background: var(--mint);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 76px;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background:
+    radial-gradient(900px 420px at 88% -10%, rgba(255, 255, 255, 0.85), transparent 55%),
+    radial-gradient(700px 380px at 0% 12%, rgba(212, 239, 232, 0.9), transparent 50%),
+    #e7f4f0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+::selection {
+  background: #b7ebe3;
+  color: var(--ink);
+}
+
+:focus-visible {
+  outline: 2px solid var(--teal-deep);
+  outline-offset: 3px;
+}
