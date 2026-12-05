@@ -1,0 +1,265 @@
+{
+  "case_id": "SIM-STROKE-VB-01",
+  "unit": "MED-7",
+  "patient_label": "Woman · suspected stroke · Virginia Beach",
+  "duration_seconds": 46,
+  "basis": {
+    "source": "Dramatised EMS stroke response in Virginia Beach, USA. 0–5 s AI-generated (Veo); 5–35 s EgoEMS simulated-exercise chest-cam (UVA-DSA, CC BY-SA 4.0, cropped); 35–46 s AI-generated with simulated monitor composited. Units, capacity, ETAs and hospital choice are simulated. Medical decisions stay with the care team.",
+    "presentation": "Woman collapsed at roadside; suspected stroke. Onset time Unknown unless observed or reported in audio.",
+    "initial_vitals": null,
+    "onset_time": "Unknown"
+  },
+  "location": {
+    "label": "Virginia Beach, VA",
+    "lat": 36.8512,
+    "lon": -75.978
+  },
+  "dispatch_log": [
+    {
+      "time": "14:12",
+      "event": "911: woman down at roadside, Virginia Beach; possible stroke"
+    },
+    {
+      "time": "14:14",
+      "event": "MED-7 assigned"
+    },
+    {
+      "time": "14:19",
+      "event": "MED-7 on scene · patient assessment begins"
+    },
+    {
+      "time": "14:28",
+      "event": "Preparing for transport; destination chosen by care team"
+    }
+  ],
+  "simulation_notice": "Simulated stroke incident in Virginia Beach, USA. Mixed AI-generated and EgoEMS exercise footage. Simulated hospital capacity and EMS units. Diagnosis and destination stay with the care team.",
+  "users": [
+    {
+      "id": "ravi",
+      "name": "Alex Rivera",
+      "role": "crew",
+      "title": "Paramedic · MED-7",
+      "unit": "MED-7"
+    },
+    {
+      "id": "meera",
+      "name": "Jordan Lee",
+      "role": "dispatch",
+      "title": "Dispatcher · VB EMS control"
+    },
+    {
+      "id": "priya",
+      "name": "Sam Okonkwo",
+      "role": "hospital",
+      "facility_id": "vbgh",
+      "title": "Receiving nurse · Virginia Beach General"
+    },
+    {
+      "id": "lakshmi",
+      "name": "Casey Nguyen",
+      "role": "hospital",
+      "facility_id": "princess-anne",
+      "title": "Receiving nurse · Princess Anne"
+    },
+    {
+      "id": "kavya",
+      "name": "Riley Brooks",
+      "role": "hospital",
+      "facility_id": "leigh",
+      "title": "Receiving nurse · Sentara Leigh"
+    },
+    {
+      "id": "farhan",
+      "name": "Morgan Ellis",
+      "role": "hospital",
+      "facility_id": "chesapeake",
+      "title": "Receiving nurse · Chesapeake Regional"
+    }
+  ],
+  "facilities": [
+    {
+      "id": "vbgh",
+      "name": "Virginia Beach General Hospital",
+      "short": "VB General",
+      "osm": {
+        "type": "way",
+        "id": 48734994,
+        "tags": {}
+      },
+      "lat": 36.8649846,
+      "lon": -76.0260852,
+      "nurse": {
+        "id": "priya",
+        "name": "Sam Okonkwo"
+      },
+      "simulated_status": {
+        "ed_beds": 3,
+        "resus_bays": 1,
+        "ct": "available",
+        "stroke_ready": true,
+        "neuro_on_call": true,
+        "diversion": false,
+        "trauma": true,
+        "reported_at": "14:20"
+      }
+    },
+    {
+      "id": "princess-anne",
+      "name": "Sentara Princess Anne Hospital",
+      "short": "Princess Anne",
+      "osm": {
+        "type": "way",
+        "id": 0,
+        "tags": {}
+      },
+      "lat": 36.7762387,
+      "lon": -76.0977087,
+      "nurse": {
+        "id": "lakshmi",
+        "name": "Casey Nguyen"
+      },
+      "simulated_status": {
+        "ed_beds": 2,
+        "resus_bays": 1,
+        "ct": "available",
+        "stroke_ready": true,
+        "neuro_on_call": true,
+        "diversion": false,
+        "trauma": true,
+        "reported_at": "14:18"
+      }
+    },
+    {
+      "id": "leigh",
+      "name": "Sentara Leigh Hospital",
+      "short": "Leigh",
+      "osm": {
+        "type": "way",
+        "id": 0,
+        "tags": {}
+      },
+      "lat": 36.8508942,
+      "lon": -76.1899418,
+      "nurse": {
+        "id": "kavya",
+        "name": "Riley Brooks"
+      },
+      "simulated_status": {
+        "ed_beds": 2,
+        "resus_bays": 1,
+        "ct": "available",
+        "stroke_ready": true,
+        "neuro_on_call": false,
+        "diversion": false,
+        "trauma": true,
+        "reported_at": "14:17"
+      }
+    },
+    {
+      "id": "chesapeake",
+      "name": "Chesapeake Regional Medical Center",
+      "short": "Chesapeake Regional",
+      "osm": {
+        "type": "way",
+        "id": 0,
+        "tags": {}
+      },
+      "lat": 36.7481562,
+      "lon": -76.2470996,
+      "nurse": {
+        "id": "farhan",
+        "name": "Morgan Ellis"
+      },
+      "simulated_status": {
+        "ed_beds": 1,
+        "resus_bays": 1,
+        "ct": "busy",
+        "stroke_ready": true,
+        "neuro_on_call": true,
+        "diversion": false,
+        "trauma": true,
+        "reported_at": "14:16"
+      }
+    }
+  ],
+  "clip_labels": {
+    "final.mp4": "Stroke · roadside → EgoEMS → monitor",
+    "main.mp4": "Stroke · roadside → EgoEMS (35 s, no monitor ending)",
+    "main-noisy.mp4": "Stroke · stress/noisy",
+    "street-normal.mp4": "Negative · street (must not activate)"
+  },
+  "playlist": ["final.mp4"],
+  "negative_clips": ["street-normal.mp4"],
+  "handover_sheet": {
+    "sections": [
+      {
+        "id": "patient",
+        "label": "PATIENT",
+        "slots": [
+          { "id": "identity", "label": "Identity", "from": ["patient_label"] },
+          { "id": "presentation", "label": "Presentation", "from": ["observation", "scene", "face", "speech"] }
+        ]
+      },
+      {
+        "id": "situation",
+        "label": "SITUATION",
+        "slots": [
+          { "id": "location", "label": "Location", "from": ["location"] },
+          { "id": "onset", "label": "Onset", "from": ["onset", "Onset time", "Last known well"], "unknown_ok": true },
+          { "id": "chief", "label": "Chief complaint", "from": ["chief", "observation"] }
+        ]
+      },
+      {
+        "id": "findings",
+        "label": "FINDINGS",
+        "slots": [
+          { "id": "HR", "label": "HR", "from": ["HR"] },
+          { "id": "SpO2", "label": "SpO2", "from": ["SpO2"] },
+          { "id": "NIBP", "label": "NIBP", "from": ["NIBP", "BP"] },
+          { "id": "RR", "label": "RR", "from": ["RR"] },
+          { "id": "TEMP", "label": "TEMP", "from": ["TEMP"] },
+          { "id": "FAST", "label": "FAST / neuro", "from": ["FAST", "face", "arms", "speech", "GCS", "pupils", "glucose"] }
+        ]
+      },
+      {
+        "id": "actions",
+        "label": "ACTIONS",
+        "slots": [
+          { "id": "care", "label": "Care so far", "from": ["care", "Crew speech", "audio"] },
+          { "id": "destination", "label": "Destination", "from": ["destination"] },
+          { "id": "eta", "label": "ETA", "from": ["eta"] }
+        ]
+      }
+    ]
+  },
+  "timeline_anchors": [
+    {
+      "id": "last-known-well",
+      "label": "Last known well",
+      "clock": null,
+      "status": "unknown",
+      "note": "Onset time Unknown unless observed or reported"
+    },
+    {
+      "id": "found",
+      "label": "Found collapsed",
+      "clock": "14:12",
+      "status": "dispatch-reported",
+      "note": "911 caller reported woman down"
+    },
+    {
+      "id": "onset-time",
+      "label": "Onset time",
+      "clock": null,
+      "status": "unknown",
+      "note": "Unseen/unheard = Unknown"
+    }
+  ],
+  "footage_chapters": {
+    "arrival": 0,
+    "on_scene": 5,
+    "assessment": 15,
+    "transport": 26,
+    "monitor": 35
+  }
+}

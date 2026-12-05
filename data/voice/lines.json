@@ -1,0 +1,37 @@
+[
+ {
+  "file": "01-medic.mp3",
+  "speaker": "medic",
+  "text": "Hey FHOS, pre-alert Virginia Beach General."
+ },
+ {
+  "file": "02-fhos.mp3",
+  "speaker": "fhos",
+  "text": "Stroke alert. Pressure one seventy eight over one oh two. Sugar one seventeen. When was she last seen well?"
+ },
+ {
+  "file": "03-medic.mp3",
+  "speaker": "medic",
+  "text": "One hour ago."
+ },
+ {
+  "file": "04-fhos.mp3",
+  "speaker": "fhos",
+  "text": "Added. Confirm to send?"
+ },
+ {
+  "file": "05-medic.mp3",
+  "speaker": "medic",
+  "text": "Confirm."
+ },
+ {
+  "file": "06-fhos.mp3",
+  "speaker": "fhos",
+  "text": "Sent."
+ },
+ {
+  "file": "07-fhos.mp3",
+  "speaker": "fhos",
+  "text": "Sam has acknowledged."
+ }
+]

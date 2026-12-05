@@ -1,0 +1,230 @@
+{
+  "case_id": "SIM-RTA-108",
+  "unit": "AMB-17",
+  "patient_label": "Adult male · RTA · Porvorim, North Goa",
+  "duration_seconds": 40,
+  "basis": {
+    "source": "Dramatised road-traffic collision response in Porvorim, North Goa. AI-generated body-cam (Veo) with simulated monitor composited. Units, capacity, ETAs and hospital choice are simulated. Medical decisions stay with the care team.",
+    "presentation": "Adult male after roadside collision. Open ankle wound. Onset/accident time Unknown unless reported by witness audio.",
+    "initial_vitals": null,
+    "onset_time": "Unknown"
+  },
+  "location": {
+    "label": "Porvorim, North Goa",
+    "lat": 15.525,
+    "lon": 73.821
+  },
+  "dispatch_log": [
+    {
+      "time": "08:08",
+      "event": "108: RTA Porvorim roadside"
+    },
+    {
+      "time": "08:10",
+      "event": "AMB-17 assigned"
+    },
+    {
+      "time": "08:14",
+      "event": "AMB-17 on scene · care begins"
+    },
+    {
+      "time": "08:18",
+      "event": "Transfer toward ambulance; destination chosen by care team"
+    }
+  ],
+  "simulation_notice": "Simulated RTA incident in Porvorim, North Goa. AI-generated footage with simulated monitor. Simulated hospital capacity and EMS units. Diagnosis and destination stay with the care team.",
+  "users": [
+    {
+      "id": "ravi",
+      "name": "Ravi Naik",
+      "role": "crew",
+      "title": "EMT · AMB-17",
+      "unit": "AMB-17"
+    },
+    {
+      "id": "meera",
+      "name": "Meera Desai",
+      "role": "dispatch",
+      "title": "Dispatcher · 108 Goa control"
+    },
+    {
+      "id": "priya",
+      "name": "Priya Fernandes",
+      "role": "hospital",
+      "facility_id": "gmc",
+      "title": "Receiving nurse · Goa Medical College"
+    },
+    {
+      "id": "lakshmi",
+      "name": "Lakshmi Rao",
+      "role": "hospital",
+      "facility_id": "manipal-goa",
+      "title": "Receiving nurse · Manipal Hospital Goa"
+    },
+    {
+      "id": "kavya",
+      "name": "Kavya Silva",
+      "role": "hospital",
+      "facility_id": "healthway",
+      "title": "Receiving nurse · Healthway"
+    },
+    {
+      "id": "farhan",
+      "name": "Farhan Khan",
+      "role": "hospital",
+      "facility_id": "vision-mapusa",
+      "title": "Receiving nurse · Vision Mapusa"
+    }
+  ],
+  "facilities": [
+    {
+      "id": "gmc",
+      "name": "Goa Medical College",
+      "short": "GMC",
+      "osm": { "type": "way", "id": 1505956486, "tags": {} },
+      "lat": 15.464964,
+      "lon": 73.8619246,
+      "nurse": { "id": "priya", "name": "Priya Fernandes" },
+      "simulated_status": {
+        "ed_beds": 2,
+        "resus_bays": 1,
+        "ct": "available",
+        "stroke_ready": true,
+        "neuro_on_call": true,
+        "diversion": false,
+        "trauma": true,
+        "reported_at": "08:16"
+      }
+    },
+    {
+      "id": "manipal-goa",
+      "name": "Manipal Goa Cancer and General Hospital",
+      "short": "Manipal Goa",
+      "osm": { "type": "way", "id": 1019344277, "tags": {} },
+      "lat": 15.4602159,
+      "lon": 73.8132838,
+      "nurse": { "id": "lakshmi", "name": "Lakshmi Rao" },
+      "simulated_status": {
+        "ed_beds": 3,
+        "resus_bays": 1,
+        "ct": "available",
+        "stroke_ready": false,
+        "neuro_on_call": false,
+        "diversion": false,
+        "trauma": true,
+        "reported_at": "08:15"
+      }
+    },
+    {
+      "id": "healthway",
+      "name": "Healthway Hospitals",
+      "short": "Healthway",
+      "osm": { "type": "way", "id": 1349188907, "tags": {} },
+      "lat": 15.4856145,
+      "lon": 73.9108703,
+      "nurse": { "id": "kavya", "name": "Kavya Silva" },
+      "simulated_status": {
+        "ed_beds": 2,
+        "resus_bays": 1,
+        "ct": "busy",
+        "stroke_ready": false,
+        "neuro_on_call": false,
+        "diversion": false,
+        "trauma": true,
+        "reported_at": "08:14"
+      }
+    },
+    {
+      "id": "vision-mapusa",
+      "name": "Vision Multispeciality Hospital",
+      "short": "Vision Mapusa",
+      "osm": { "type": "way", "id": 1209655354, "tags": {} },
+      "lat": 15.604046,
+      "lon": 73.8200573,
+      "nurse": { "id": "farhan", "name": "Farhan Khan" },
+      "simulated_status": {
+        "ed_beds": 1,
+        "resus_bays": 1,
+        "ct": "available",
+        "stroke_ready": false,
+        "neuro_on_call": false,
+        "diversion": false,
+        "trauma": false,
+        "reported_at": "08:13"
+      }
+    }
+  ],
+  "clip_labels": {
+    "main.mp4": "RTA · arrival → care → monitor",
+    "alternate.mp4": "RTA · alternate earlier reading",
+    "unreadable.mp4": "RTA · unreadable earlier reading",
+    "main-noisy.mp4": "RTA · stress/noisy",
+    "street-normal.mp4": "Negative · street (must not activate)"
+  },
+  "playlist": ["main.mp4"],
+  "negative_clips": ["street-normal.mp4"],
+  "timeline_anchors": [
+    {
+      "id": "accident-time",
+      "label": "Accident time",
+      "clock": null,
+      "status": "unknown",
+      "note": "Unknown unless witness states it"
+    },
+    {
+      "id": "found",
+      "label": "Found on road",
+      "clock": "08:08",
+      "status": "dispatch-reported",
+      "note": "108 caller reported RTA"
+    }
+  ],
+  "handover_sheet": {
+    "sections": [
+      {
+        "id": "patient",
+        "label": "PATIENT",
+        "slots": [
+          { "id": "identity", "label": "Identity", "from": ["patient_label"] },
+          { "id": "presentation", "label": "Presentation", "from": ["observation", "scene"] }
+        ]
+      },
+      {
+        "id": "situation",
+        "label": "SITUATION",
+        "slots": [
+          { "id": "mechanism", "label": "Mechanism", "from": ["mechanism", "observation"] },
+          { "id": "onset", "label": "Onset / accident time", "from": ["onset", "Onset time", "Accident time"], "unknown_ok": true },
+          { "id": "witness", "label": "Witness", "from": ["witness", "Bystander"] }
+        ]
+      },
+      {
+        "id": "findings",
+        "label": "FINDINGS",
+        "slots": [
+          { "id": "HR", "label": "HR", "from": ["HR"] },
+          { "id": "SpO2", "label": "SpO2", "from": ["SpO2"] },
+          { "id": "NIBP", "label": "NIBP", "from": ["NIBP", "BP"] },
+          { "id": "RR", "label": "RR", "from": ["RR"] },
+          { "id": "TEMP", "label": "TEMP", "from": ["TEMP"] },
+          { "id": "wound", "label": "Injury", "from": ["wound", "Injury", "speech"] }
+        ]
+      },
+      {
+        "id": "actions",
+        "label": "ACTIONS",
+        "slots": [
+          { "id": "care", "label": "Care so far", "from": ["care", "Crew speech", "audio"] },
+          { "id": "destination", "label": "Destination", "from": ["destination"] },
+          { "id": "eta", "label": "ETA", "from": ["eta"] }
+        ]
+      }
+    ]
+  },
+  "footage_chapters": {
+    "arrival": 0,
+    "care": 8,
+    "transfer": 16,
+    "ambulance": 24
+  }
+}

@@ -1,0 +1,419 @@
+{
+ "retrieved_at": "2026-12-04T15:34:23+00:00",
+ "endpoint": "https://nominatim.openstreetmap.org/search",
+ "licence": "Data (c) OpenStreetMap contributors, ODbL 1.0",
+ "results": {
+  "Victoria Hospital Bengaluru": [
+   {
+    "place_id": 252143990,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 150350476,
+    "lat": "12.9635035",
+    "lon": "77.5737113",
+    "category": "amenity",
+    "type": "hospital",
+    "place_rank": 30,
+    "importance": 0.36640063663752165,
+    "addresstype": "amenity",
+    "name": "Victoria Hospital",
+    "display_name": "Victoria Hospital, BGS Flyover, K.R Market, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560018, India",
+    "extratags": {
+     "building": "hospital",
+     "heritage": "2",
+     "ref:nmma": "KR20011022",
+     "wikidata": "Q7926782",
+     "emergency": "yes",
+     "wikipedia": "en:Victoria Hospital (Bangalore Medical College)",
+     "healthcare": "hospital",
+     "wheelchair": "yes",
+     "heritage:website": "https://nmma.nic.in/nmma/exploreBuiltState.do?state=29",
+     "heritage:operator": "nmma",
+     "wikimedia_commons": "Category:Victoria Hospital, Bangalore",
+     "name:etymology:wikidata": "Q9439"
+    },
+    "boundingbox": [
+     "12.9631549",
+     "12.9638365",
+     "77.5734212",
+     "77.5739684"
+    ]
+   }
+  ],
+  "National Institute of Mental Health and Neurosciences Bengaluru": [
+   {
+    "place_id": 250542459,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "relation",
+    "osm_id": 9365463,
+    "lat": "12.9374894",
+    "lon": "77.5941420",
+    "category": "amenity",
+    "type": "university",
+    "place_rank": 30,
+    "importance": 0.39965982201271655,
+    "addresstype": "amenity",
+    "name": "National Institute of Mental Health and NeuroSciences",
+    "display_name": "National Institute of Mental Health and NeuroSciences, 15th Cross Road, Chinnayanapalya, Lakkasandra, Someshwara Nagara, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560030, India",
+    "extratags": {
+     "website": "https://nimhans.ac.in",
+     "emergency": "yes",
+     "wikipedia": "en:National Institute of Mental Health and Neurosciences",
+     "healthcare": "hospital",
+     "start_date": "1847",
+     "historic:name": "Lunatic Asylum"
+    },
+    "boundingbox": [
+     "12.9317420",
+     "12.9434892",
+     "77.5925251",
+     "77.6018657"
+    ]
+   }
+  ],
+  "St. John's Medical College Hospital Bengaluru": [
+   {
+    "place_id": 252064806,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "relation",
+    "osm_id": 17069662,
+    "lat": "12.9296784",
+    "lon": "77.6183585",
+    "category": "amenity",
+    "type": "hospital",
+    "place_rank": 30,
+    "importance": 7.094453345536e-05,
+    "addresstype": "amenity",
+    "name": "St.John's Medical College Hospital",
+    "display_name": "St.John's Medical College Hospital, Sarjapur Road, Kormangala West, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560034, India",
+    "extratags": {
+     "email": "sjmcbng@rguhs.nic.in",
+     "website": "http://www.stjohns.in/hospital/#sthash.1e07FWcp.dpuf",
+     "building": "yes",
+     "emergency": "yes",
+     "healthcare": "hospital",
+     "operator:type": "private",
+     "healthcare:speciality": "multi speciality"
+    },
+    "boundingbox": [
+     "12.9288468",
+     "12.9304491",
+     "77.6178180",
+     "77.6193683"
+    ]
+   }
+  ],
+  "Sanjay Gandhi Institute of Trauma and Orthopaedics Bengaluru": [],
+  "Sri Jayadeva Institute of Cardiovascular Sciences Bengaluru": [],
+  "Kidwai Memorial Institute of Oncology Bengaluru": [
+   {
+    "place_id": 251883342,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 239738408,
+    "lat": "12.9364252",
+    "lon": "77.5981658",
+    "category": "amenity",
+    "type": "hospital",
+    "place_rank": 30,
+    "importance": 7.094453345536e-05,
+    "addresstype": "amenity",
+    "name": "Kidwai Memorial Institute of Oncology",
+    "display_name": "Kidwai Memorial Institute of Oncology, Doctor M H Marigowda Road, Lakkasandra, Bengaluru Central City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560029, India",
+    "extratags": {
+     "website": "https://www.kidwai.kar.nic.in/",
+     "wikidata": "Q6405058",
+     "emergency": "yes",
+     "wikipedia": "en:Kidwai Memorial Institute of Oncology",
+     "check_date": "2026-04-08",
+     "healthcare": "hospital",
+     "operator:type": "private",
+     "healthcare:speciality": "oncology",
+     "name:etymology:wikidata": "Q7282619"
+    },
+    "boundingbox": [
+     "12.9345698",
+     "12.9384822",
+     "77.5966023",
+     "77.5996754"
+    ]
+   }
+  ],
+  "Bowring and Lady Curzon Hospital Bengaluru": [
+   {
+    "place_id": 252787287,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 45444044,
+    "lat": "12.9833430",
+    "lon": "77.6046868",
+    "category": "amenity",
+    "type": "hospital",
+    "place_rank": 30,
+    "importance": 7.094453345536e-05,
+    "addresstype": "amenity",
+    "name": "Bowring and Lady Curzon Hospitals",
+    "display_name": "Bowring and Lady Curzon Hospitals, Lady Curzon Road, Tasker Town, Shivajinagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560001, India",
+    "extratags": {
+     "fax": "+91-80-25591325",
+     "phone": "+91-80-25591325",
+     "website": "https://sabvmcri.karnataka.gov.in/",
+     "healthcare": "hospital",
+     "operator:type": "government",
+     "healthcare:speciality": "Bio-Chemistry; Cardiology; Cardiothoracic Surgery; Dermatology; ENT; General Medicine; General Surgery; Micro-Biology; Neurology; Ophthalmology; Orthopedics Pathology; Pediatric Surgery; Plastic Surgery; Psychiatry; Pulmonology; Radio-Diagnosis;"
+    },
+    "boundingbox": [
+     "12.9819447",
+     "12.9840783",
+     "77.6033731",
+     "77.6060501"
+    ]
+   }
+  ],
+  "Sagar Hospital Jayanagar Bengaluru": [
+   {
+    "place_id": 253135549,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 442048030,
+    "lat": "12.9279480",
+    "lon": "77.5998498",
+    "category": "amenity",
+    "type": "hospital",
+    "place_rank": 30,
+    "importance": 7.094453345536e-05,
+    "addresstype": "amenity",
+    "name": "Sagar Hospitals",
+    "display_name": "Sagar Hospitals, Bannerghatta Road, Jayanagar, Tilak Nagara, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560041, India",
+    "extratags": {
+     "email": "infojnr@sagarhospitals.in",
+     "phone": "08042888888",
+     "website": "https://www.sagarhospitals.in/",
+     "emergency": "yes",
+     "healthcare": "hospital",
+     "operator:type": "private"
+    },
+    "boundingbox": [
+     "12.9275145",
+     "12.9282826",
+     "77.5993228",
+     "77.6003872"
+    ]
+   },
+   {
+    "place_id": 252708546,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 1070254109,
+    "lat": "12.9276723",
+    "lon": "77.5998977",
+    "category": "amenity",
+    "type": "parking",
+    "place_rank": 30,
+    "importance": 7.094453345536e-05,
+    "addresstype": "amenity",
+    "name": "Sagar Hospital Parking",
+    "display_name": "Sagar Hospital Parking, Bannerghatta Road, Jayanagar, Tilak Nagara, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560041, India",
+    "extratags": null,
+    "boundingbox": [
+     "12.9276223",
+     "12.9277223",
+     "77.5998477",
+     "77.5999477"
+    ]
+   }
+  ],
+  "Sanjay Gandhi Hospital": [
+   {
+    "place_id": 253128167,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 5234788060,
+    "lat": "12.9269665",
+    "lon": "77.5929984",
+    "category": "highway",
+    "type": "bus_stop",
+    "place_rank": 30,
+    "importance": 7.094453345536e-05,
+    "addresstype": "highway",
+    "name": "Sanjay Gandhi Hospital",
+    "display_name": "Sanjay Gandhi Hospital, 32nd Cross Road, Tilak Nagar, Jayanagar East, Tilak Nagara, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560041, India",
+    "extratags": {
+     "bus": "yes",
+     "network": "BMTC",
+     "operator": "BMTC",
+     "network:wikidata": "Q3345039",
+     "public_transport": "platform",
+     "network:wikipedia": "en:Bengaluru Metropolitan Transport Corporation"
+    },
+    "boundingbox": [
+     "12.9269165",
+     "12.9270165",
+     "77.5929484",
+     "77.5930484"
+    ]
+   }
+  ],
+  "Jayadeva Hospital": [
+   {
+    "place_id": 253135593,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 13046007577,
+    "lat": "12.9167282",
+    "lon": "77.5997303",
+    "category": "railway",
+    "type": "stop",
+    "place_rank": 30,
+    "importance": 7.094453345536e-05,
+    "addresstype": "railway",
+    "name": "Jayadeva Hospital",
+    "display_name": "Jayadeva Hospital, Marenahalli Road, J.P Nagar, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560078, India",
+    "extratags": {
+     "code": "JDHP",
+     "subway": "yes",
+     "network": "Namma Metro",
+     "operator": "Bangalore Metro Rail Corporation Limited",
+     "wheelchair": "yes",
+     "public_transport": "stop_position",
+     "public_transport:version": "2"
+    },
+    "boundingbox": [
+     "12.9166782",
+     "12.9167782",
+     "77.5996803",
+     "77.5997803"
+    ]
+   },
+   {
+    "place_id": 252721410,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 13046007578,
+    "lat": "12.9167643",
+    "lon": "77.6004425",
+    "category": "railway",
+    "type": "stop",
+    "place_rank": 30,
+    "importance": 7.094453345536e-05,
+    "addresstype": "railway",
+    "name": "Jayadeva Hospital",
+    "display_name": "Jayadeva Hospital, Outer Ring Road, Maruthi Layout, J.P Nagar, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560029, India",
+    "extratags": {
+     "code": "JDHP",
+     "subway": "yes",
+     "network": "Namma Metro",
+     "operator": "Bangalore Metro Rail Corporation Limited",
+     "wheelchair": "yes",
+     "public_transport": "stop_position",
+     "public_transport:version": "2"
+    },
+    "boundingbox": [
+     "12.9167143",
+     "12.9168143",
+     "77.6003925",
+     "77.6004925"
+    ]
+   },
+   {
+    "place_id": 431043837,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 14330409075,
+    "lat": "12.9170755",
+    "lon": "77.5999445",
+    "category": "railway",
+    "type": "stop",
+    "place_rank": 30,
+    "importance": 7.094453345536e-05,
+    "addresstype": "railway",
+    "name": "Jayadeva Hospital",
+    "display_name": "Jayadeva Hospital, North Concourse, J.P Nagar, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560029, India",
+    "extratags": {
+     "code": "JDHP",
+     "subway": "yes",
+     "network": "Namma Metro",
+     "operator": "Bangalore Metro Rail Corporation Limited",
+     "wheelchair": "yes",
+     "public_transport": "stop_position",
+     "public_transport:version": "2"
+    },
+    "boundingbox": [
+     "12.9170255",
+     "12.9171255",
+     "77.5998945",
+     "77.5999945"
+    ]
+   },
+   {
+    "place_id": 252639367,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 3302642058,
+    "lat": "12.9167310",
+    "lon": "77.5999663",
+    "category": "railway",
+    "type": "station",
+    "place_rank": 30,
+    "importance": 7.094453345536e-05,
+    "addresstype": "railway",
+    "name": "Jayadeva Hospital",
+    "display_name": "Jayadeva Hospital, Jayadeva Hospital Underpass, J.P Nagar, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560041, India",
+    "extratags": {
+     "lit": "yes",
+     "code": "JDHP",
+     "layer": "1",
+     "subway": "yes",
+     "network": "Namma Metro",
+     "shelter": "yes",
+     "station": "subway",
+     "website": "https://english.brmc.co.in",
+     "operator": "Bangalore Metro Rail Corporation Limited",
+     "platforms": "2",
+     "start_date": "2025-08-10",
+     "wheelchair": "yes",
+     "internet_access": "no",
+     "network:wikidata": "Q279343",
+     "public_transport": "station",
+     "public_transport:version": "2"
+    },
+    "boundingbox": [
+     "12.9117310",
+     "12.9217310",
+     "77.5949663",
+     "77.6049663"
+    ]
+   },
+   {
+    "place_id": 431043838,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 14330409076,
+    "lat": "12.9163713",
+    "lon": "77.5999775",
+    "category": "railway",
+    "type": "stop",
+    "place_rank": 30,
+    "importance": 7.094453345536e-05,
+    "addresstype": "railway",
+    "name": "Jayadeva Hospital",
+    "display_name": "Jayadeva Hospital, South Concourse, J.P Nagar, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560078, India",
+    "extratags": {
+     "code": "JDHP",
+     "subway": "yes",
+     "network": "Namma Metro",
+     "operator": "Bangalore Metro Rail Corporation Limited",
+     "wheelchair": "yes",
+     "public_transport": "stop_position",
+     "public_transport:version": "2"
+    },
+    "boundingbox": [
+     "12.9163213",
+     "12.9164213",
+     "77.5999275",
+     "77.6000275"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,1 @@
+{"activate": true, "reason": "A first responder wearing orange medical gloves is attending to a distressed woman sitting on the sidewalk curb holding her head.", "confidence": 0.95, "integration": "gemini", "cost": {"op": "retrieve_source_evidence", "model": "gemini-3.5-flash", "input_tokens": 1172, "output_tokens": 49, "usd": 0.0, "path": "gemini"}}

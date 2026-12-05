@@ -1,0 +1,14 @@
+.ow { height: 100vh; }
+.ow-controls { flex: none; padding: 10px 12px; gap: 8px; align-items: flex-start; }
+.ow-pick { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.ow-pick label { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-weight: 600; }
+.ow-pick button { font: inherit; font-weight: 600; font-size: 13px; background: #0b5cab; color: #fff; border: 0; border-radius: 5px; padding: 9px 12px; cursor: pointer; }
+.ow-pick button.ow-stop { background: #c8102e; }
+.ow button:disabled { opacity: 0.7; }
+.ow-link { font: inherit; background: none; border: 0; color: #0b5cab; cursor: pointer; text-decoration: underline; padding: 0; }
+.ow-key { display: grid; gap: 4px; width: 100%; font-size: 13px; }
+.ow-key input { padding: 8px; border-radius: 5px; border: 1px solid #d8dee6; }
+.ow .cx-top button { background: none; border: 0; color: #c5d6e8; cursor: pointer; font: inherit; }
+.ow .cx-item, .ow .cx-row { cursor: pointer; }
+.ow .cx-heard li, .ow .cx-vitals button:disabled { opacity: 1; }
+@media (max-width: 1100px) { .ow { height: auto; min-height: 100vh; } }

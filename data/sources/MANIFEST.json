@@ -1,0 +1,92 @@
+{
+  "synthea-fhir-r4": {
+    "id": "synthea-fhir-r4",
+    "file": "synthea_sample_data_fhir_latest.zip",
+    "url": "https://synthetichealth.github.io/synthea-sample-data/downloads/latest/synthea_sample_data_fhir_latest.zip",
+    "licence": "Synthea sample data: free of cost, privacy and security restrictions (official statement); generator Apache-2.0",
+    "attribution": "Jason Walonoski et al., Synthea, JAMIA 25(3) 230-238, https://doi.org/10.1093/jamia/ocx079",
+    "retrieved_at": "2026-12-04T15:31:09+00:00",
+    "bytes": 39299320,
+    "sha256": "171d47ce7583069da5b86d2b9c9511d02c6c2dd8d368c8caddf91e7c82779c89"
+  },
+  "bidmc01-signals": {
+    "id": "bidmc01-signals",
+    "file": "bidmc_01_Signals.csv",
+    "url": "https://physionet.org/files/bidmc/1.0.0/bidmc_csv/bidmc_01_Signals.csv",
+    "licence": "ODC-By 1.0",
+    "attribution": "Contains information from the BIDMC PPG and Respiration Dataset (PhysioNet), ODC Attribution License. Pimentel MAF et al., IEEE TBME 64(8) 2017.",
+    "retrieved_at": "2026-12-04T15:31:38+00:00",
+    "bytes": 2678552,
+    "sha256": "21495169cc36e82352d8e12cc6430927946d02d240b030715088d02396ea2d5c"
+  },
+  "bidmc01-numerics": {
+    "id": "bidmc01-numerics",
+    "file": "bidmc_01_Numerics.csv",
+    "url": "https://physionet.org/files/bidmc/1.0.0/bidmc_csv/bidmc_01_Numerics.csv",
+    "licence": "ODC-By 1.0",
+    "attribution": "BIDMC PPG and Respiration Dataset (PhysioNet), ODC Attribution License.",
+    "retrieved_at": "2026-12-04T15:31:39+00:00",
+    "bytes": 7644,
+    "sha256": "27d43794cf2e7150db10e8bfe61d2bfdb26873a8f1629ffc5fbee5c9a4eb6ef5"
+  },
+  "bidmc01-fix": {
+    "id": "bidmc01-fix",
+    "file": "bidmc_01_Fix.txt",
+    "url": "https://physionet.org/files/bidmc/1.0.0/bidmc_csv/bidmc_01_Fix.txt",
+    "licence": "ODC-By 1.0",
+    "attribution": "BIDMC PPG and Respiration Dataset (PhysioNet), ODC Attribution License.",
+    "retrieved_at": "2026-12-04T15:31:41+00:00",
+    "bytes": 830,
+    "sha256": "5acedc860fdf03ac117b333bc0ef6b6579fe066382ba89abfd14ccc863b83831"
+  },
+  "ambulances-passing": {
+    "id": "ambulances-passing",
+    "file": "ambulances_passing.ogg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Het_voorbijrijden_van_twee_ambulances_met_sirenes_-_SoundCloud_-_Beeld_en_Geluid.ogg",
+    "licence": "CC BY-SA 3.0",
+    "attribution": "Het voorbijrijden van twee ambulances met sirenes, Beeld en Geluid / Geluid van Nederland, Wikimedia Commons, CC BY-SA 3.0.",
+    "retrieved_at": "2026-12-04T15:31:43+00:00",
+    "bytes": 4336723,
+    "sha256": "4d2db8ac192e8f1882996eef965d25e39595e33813f196f669180c68d2222a1c"
+  },
+  "whelen-siren": {
+    "id": "whelen-siren",
+    "file": "Whelen.ogg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Whelen.ogg",
+    "licence": "CC0 1.0",
+    "attribution": "Heggyhomolit, Whelen emergency siren tones, Wikimedia Commons, CC0.",
+    "retrieved_at": "2026-12-04T15:31:44+00:00",
+    "bytes": 96542,
+    "sha256": "3262ec3727d7847313238c12ea1a6db550f09219d1c0540bbb49af3e091fa433"
+  },
+  "vital-signs-monitor": {
+    "id": "vital-signs-monitor",
+    "file": "Vital_signs_monitor_display.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Vital_signs_monitor_display.jpg",
+    "licence": "Public domain (U.S. Navy work)",
+    "attribution": "Petty Officer 1st Class James Stenberg, Vital signs monitor display, U.S. Navy, public domain, via Wikimedia Commons.",
+    "retrieved_at": "2026-12-04T15:31:45+00:00",
+    "bytes": 2175697,
+    "sha256": "06ea2f85255bfe20775d9c5328b35f7a28de15cd63adf863db9caaf6b86bf82c"
+  },
+  "ambulance-interior": {
+    "id": "ambulance-interior",
+    "file": "Ambulance-interior.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Ambulance-interior.jpg",
+    "licence": "Public domain dedication",
+    "attribution": "Ypy31, Ambulance-interior.jpg, public domain, via Wikimedia Commons.",
+    "retrieved_at": "2026-12-04T15:31:46+00:00",
+    "bytes": 3115125,
+    "sha256": "b27ede48cb6b608263376390c95493f18c1574c6badee0d59dff72418507a8b8"
+  },
+  "save-a-life-cymru": {
+    "id": "save-a-life-cymru",
+    "file": "Save_a_Life_Cymru_-_Training_video.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Save_a_Life_Cymru_-_Training_video.webm",
+    "licence": "CC BY 3.0",
+    "attribution": "Welsh Government / Llywodraeth Cymru, Save a Life Cymru - Training video, CC BY 3.0, via Wikimedia Commons.",
+    "retrieved_at": "2026-12-04T15:40:49+00:00",
+    "bytes": 90890392,
+    "sha256": "52d32f03ddeed2f4dca400755f6f680bcf8049f73c8787e646c9c3c1499807aa"
+  }
+}

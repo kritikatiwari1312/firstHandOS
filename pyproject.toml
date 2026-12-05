@@ -1,0 +1,10 @@
+[project]
+name = "firsthandos"
+version = "0.1.0"
+description = "FirstHandOS prototype for Build with Google Gemini PS02"
+requires-python = ">=3.11"
+readme = "README.md"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

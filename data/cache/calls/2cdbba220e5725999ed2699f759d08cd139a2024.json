@@ -1,0 +1,1 @@
+{"choices": [{"message": {"content": "{\n  \"intent\": \"question\",\n  \"need\": \"any\",\n  \"hospital_id\": null,\n  \"minutes\": null\n}"}}], "usage": {"prompt_tokens": 165, "completion_tokens": 34}}

@@ -1,0 +1,391 @@
+{
+ "scene": {
+  "label": "Jayanagar 4th T Block (fictional address)",
+  "lat": 12.9196,
+  "lon": 77.5862
+ },
+ "retrieved_at": "2026-12-04T15:34:56+00:00",
+ "service": "OSRM FOSSGIS demo server router.project-osrm.org (estimated road ETA, no live traffic)",
+ "routes": [
+  {
+   "osm_type": "way",
+   "osm_id": 442048030,
+   "name": "Sagar Hospitals",
+   "lat": 12.927948,
+   "lon": 77.5998498,
+   "tags": {
+    "email": "infojnr@sagarhospitals.in",
+    "phone": "08042888888",
+    "website": "https://www.sagarhospitals.in/",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "operator:type": "private"
+   },
+   "distance_m": 3240.8,
+   "duration_s": 242.2,
+   "geometry": {
+    "coordinates": [
+     [
+      77.586289,
+      12.919711
+     ],
+     [
+      77.585907,
+      12.920016
+     ],
+     [
+      77.585858,
+      12.917093
+     ],
+     [
+      77.589361,
+      12.917182
+     ],
+     [
+      77.590078,
+      12.917019
+     ],
+     [
+      77.590921,
+      12.916983
+     ],
+     [
+      77.599871,
+      12.916824
+     ],
+     [
+      77.60043,
+      12.928324
+     ],
+     [
+      77.600232,
+      12.928328
+     ],
+     [
+      77.600233,
+      12.927949
+     ]
+    ],
+    "type": "LineString"
+   }
+  },
+  {
+   "osm_type": "relation",
+   "osm_id": 17069662,
+   "name": "St.John's Medical College Hospital",
+   "lat": 12.9296784,
+   "lon": 77.6183585,
+   "tags": {
+    "email": "sjmcbng@rguhs.nic.in",
+    "website": "http://www.stjohns.in/hospital/#sthash.1e07FWcp.dpuf",
+    "building": "yes",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "operator:type": "private",
+    "healthcare:speciality": "multi speciality"
+   },
+   "distance_m": 5136.2,
+   "duration_s": 390.2,
+   "geometry": {
+    "coordinates": [
+     [
+      77.586289,
+      12.919711
+     ],
+     [
+      77.585907,
+      12.920016
+     ],
+     [
+      77.585858,
+      12.917093
+     ],
+     [
+      77.589361,
+      12.917182
+     ],
+     [
+      77.590921,
+      12.916983
+     ],
+     [
+      77.612416,
+      12.916603
+     ],
+     [
+      77.613133,
+      12.920329
+     ],
+     [
+      77.614564,
+      12.923235
+     ],
+     [
+      77.616066,
+      12.927859
+     ],
+     [
+      77.61503,
+      12.929576
+     ],
+     [
+      77.615595,
+      12.929611
+     ],
+     [
+      77.61752,
+      12.92891
+     ],
+     [
+      77.617618,
+      12.929138
+     ],
+     [
+      77.617728,
+      12.929006
+     ]
+    ],
+    "type": "LineString"
+   }
+  },
+  {
+   "osm_type": "way",
+   "osm_id": 150350476,
+   "name": "Victoria Hospital",
+   "lat": 12.9635035,
+   "lon": 77.5737113,
+   "tags": {
+    "building": "hospital",
+    "heritage": "2",
+    "ref:nmma": "KR20011022",
+    "wikidata": "Q7926782",
+    "emergency": "yes",
+    "wikipedia": "en:Victoria Hospital (Bangalore Medical College)",
+    "healthcare": "hospital",
+    "wheelchair": "yes",
+    "heritage:website": "https://nmma.nic.in/nmma/exploreBuiltState.do?state=29",
+    "heritage:operator": "nmma",
+    "wikimedia_commons": "Category:Victoria Hospital, Bangalore",
+    "name:etymology:wikidata": "Q9439"
+   },
+   "distance_m": 6781.7,
+   "duration_s": 458.2,
+   "geometry": {
+    "coordinates": [
+     [
+      77.586289,
+      12.919711
+     ],
+     [
+      77.585907,
+      12.920016
+     ],
+     [
+      77.585832,
+      12.919454
+     ],
+     [
+      77.58589,
+      12.92331
+     ],
+     [
+      77.576151,
+      12.92348
+     ],
+     [
+      77.576883,
+      12.924438
+     ],
+     [
+      77.576962,
+      12.926626
+     ],
+     [
+      77.576627,
+      12.929251
+     ],
+     [
+      77.575226,
+      12.934369
+     ],
+     [
+      77.575318,
+      12.940606
+     ],
+     [
+      77.573692,
+      12.940641
+     ],
+     [
+      77.573489,
+      12.957139
+     ],
+     [
+      77.57503,
+      12.961109
+     ],
+     [
+      77.576829,
+      12.964078
+     ],
+     [
+      77.575436,
+      12.964637
+     ],
+     [
+      77.573676,
+      12.964473
+     ]
+    ],
+    "type": "LineString"
+   }
+  },
+  {
+   "osm_type": "relation",
+   "osm_id": 9365463,
+   "name": "National Institute of Mental Health and NeuroSciences",
+   "lat": 12.9374894,
+   "lon": 77.594142,
+   "tags": {
+    "website": "https://nimhans.ac.in",
+    "emergency": "yes",
+    "wikipedia": "en:National Institute of Mental Health and Neurosciences",
+    "healthcare": "hospital",
+    "start_date": "1847",
+    "historic:name": "Lunatic Asylum"
+   },
+   "distance_m": 2751.5,
+   "duration_s": 315.3,
+   "geometry": {
+    "coordinates": [
+     [
+      77.586289,
+      12.919711
+     ],
+     [
+      77.585907,
+      12.920016
+     ],
+     [
+      77.585832,
+      12.919454
+     ],
+     [
+      77.585946,
+      12.926109
+     ],
+     [
+      77.586328,
+      12.927422
+     ],
+     [
+      77.586039,
+      12.928646
+     ],
+     [
+      77.587316,
+      12.92861
+     ],
+     [
+      77.588125,
+      12.93088
+     ],
+     [
+      77.589466,
+      12.932623
+     ],
+     [
+      77.589859,
+      12.934438
+     ],
+     [
+      77.592706,
+      12.934426
+     ],
+     [
+      77.592704,
+      12.936117
+     ],
+     [
+      77.594383,
+      12.936098
+     ],
+     [
+      77.594492,
+      12.936663
+     ]
+    ],
+    "type": "LineString"
+   }
+  },
+  {
+   "osm_type": "way",
+   "osm_id": 239738408,
+   "name": "Kidwai Memorial Institute of Oncology",
+   "lat": 12.9364252,
+   "lon": 77.5981658,
+   "tags": {
+    "website": "https://www.kidwai.kar.nic.in/",
+    "wikidata": "Q6405058",
+    "emergency": "yes",
+    "wikipedia": "en:Kidwai Memorial Institute of Oncology",
+    "check_date": "2026-04-08",
+    "healthcare": "hospital",
+    "operator:type": "private",
+    "healthcare:speciality": "oncology",
+    "name:etymology:wikidata": "Q7282619"
+   },
+   "distance_m": 4409.2,
+   "duration_s": 330.8,
+   "geometry": {
+    "coordinates": [
+     [
+      77.586289,
+      12.919711
+     ],
+     [
+      77.585907,
+      12.920016
+     ],
+     [
+      77.585858,
+      12.917093
+     ],
+     [
+      77.589361,
+      12.917182
+     ],
+     [
+      77.590921,
+      12.916983
+     ],
+     [
+      77.599871,
+      12.916824
+     ],
+     [
+      77.600571,
+      12.931924
+     ],
+     [
+      77.601468,
+      12.936747
+     ],
+     [
+      77.601093,
+      12.937112
+     ],
+     [
+      77.599364,
+      12.937554
+     ],
+     [
+      77.599291,
+      12.93729
+     ]
+    ],
+    "type": "LineString"
+   }
+  }
+ ]
+}

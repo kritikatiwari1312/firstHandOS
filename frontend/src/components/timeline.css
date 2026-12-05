@@ -1,0 +1,21 @@
+.tl { position: absolute; z-index: 4; left: 14px; right: 14px; bottom: 26px; display: flex; align-items: stretch; gap: 12px; padding: 12px 14px; background: #fffdf9; border: 1px solid #e6dac6; border-radius: 18px; box-shadow: 0 14px 40px rgba(86, 62, 30, .16); color: #221d18; }
+.tl ol { flex: 1; display: flex; margin: 0; padding: 0; list-style: none; min-width: 0; }
+.tl li { flex: 1; min-width: 0; position: relative; display: flex; flex-direction: column; align-items: center; text-align: center; padding: 0 4px; color: #a2988a; }
+.tl li::before { content: ""; position: absolute; top: 6px; right: 50%; width: 100%; height: 3px; background: #e6dac6; }
+.tl li:first-child::before { display: none; }
+.tl li i { position: relative; width: 15px; height: 15px; border-radius: 50%; background: #fffdf9; border: 3px solid #d9ccb6; box-sizing: border-box; margin-bottom: 6px; }
+.tl li.done { color: #221d18; }
+.tl li.done::before { background: #5b3fd6; }
+.tl li.done i { background: #5b3fd6; border-color: #5b3fd6; animation: tl-pop .45s cubic-bezier(.2, .9, .3, 1.6) both; }
+.tl li.warn::before { background: #c93a2e; }
+.tl li.warn i { background: #c93a2e; border-color: #c93a2e; }
+.tl li.next i { border-color: #5b3fd6; animation: tl-wait 1.4s infinite; }
+.tl strong { font-size: 11.5px; line-height: 1.2; }
+.tl span { font-size: 11px; font-variant-numeric: tabular-nums; color: #746a5d; }
+.tl small { font-size: 10.5px; color: #746a5d; line-height: 1.2; }
+.tl > p { margin: 0; display: flex; flex-direction: column; justify-content: center; align-items: center; min-width: 84px; max-width: 96px; padding: 4px 8px; border-radius: 12px; background: #ddf1ea; color: #0b7d6b; font-size: 10.5px; text-align: center; }
+.tl > p b { font-size: 22px; line-height: 1.15; }
+.cc-map:has(.tl) .cc-reroute { bottom: 168px; }
+@keyframes tl-pop { from { scale: .4; } }
+@keyframes tl-wait { 0% { box-shadow: 0 0 0 0 rgba(91, 63, 214, .5); } 100% { box-shadow: 0 0 0 9px rgba(91, 63, 214, 0); } }
+@media (prefers-reduced-motion: reduce) { .tl li i { animation: none !important; } }

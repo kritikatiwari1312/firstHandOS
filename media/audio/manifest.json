@@ -1,0 +1,113 @@
+{
+ "synthetic": true,
+ "generator": "edge-tts (Microsoft Edge neural voices)",
+ "case": "RTA dramatisation",
+ "statements": [
+  {
+   "id": "st-witness-sunita",
+   "kind": "statement",
+   "speaker": "Sunita (bystander)",
+   "speaker_role": "witness",
+   "captured_at": "08:10",
+   "voice": "hi-IN-SwaraNeural",
+   "file": "st-witness-sunita.mp3",
+   "reference_script": "मैंने इनको आठ बजे सड़क पर पड़ा देखा। गिरते हुए नहीं देखा।"
+  },
+  {
+   "id": "st-crew-ravi",
+   "kind": "statement",
+   "speaker": "Ravi (EMT, AMB-17)",
+   "speaker_role": "crew",
+   "captured_at": "08:16",
+   "voice": "hi-IN-MadhurNeural",
+   "file": "st-crew-ravi.mp3",
+   "reference_script": "पेशेंट semi-conscious है। Right ankle open wound। BP 120/80, pulse 90, SpO2 99।"
+  }
+ ],
+ "utterances": [
+  {
+   "id": "u-evidence",
+   "label": "Ask for the earlier reading",
+   "voice": "hi-IN-MadhurNeural",
+   "file": "u-evidence.mp3",
+      "reference_script": "Ambulance में पहले monitor पे क्या था? Source दिखाओ।"
+  },
+  {
+   "id": "u-evidence-en",
+   "label": "Ask in English",
+   "voice": "en-IN-PrabhatNeural",
+   "file": "u-evidence-en.mp3",
+   "reference_script": "What did the monitor show just before we moved him? Show me the source."
+  },
+  {
+   "id": "u-approve-evidence",
+   "label": "Approve the evidence",
+   "voice": "hi-IN-MadhurNeural",
+   "file": "u-approve-evidence.mp3",
+   "reference_script": "हाँ, सही है। ये evidence approve करो।"
+  },
+  {
+   "id": "u-memory",
+   "label": "Ask what the witness said",
+   "voice": "hi-IN-MadhurNeural",
+   "file": "u-memory.mp3",
+   "reference_script": "Witness ने क्या बताया था? Accident का time पता है?"
+  },
+  {
+   "id": "u-history",
+   "label": "Ask about patient history",
+   "voice": "hi-IN-MadhurNeural",
+   "file": "u-history.mp3",
+   "reference_script": "इनकी कोई पुरानी बीमारी या allergy है?"
+  },
+  {
+   "id": "u-destination",
+   "label": "Ask for hospital options",
+   "voice": "hi-IN-MadhurNeural",
+   "file": "u-destination.mp3",
+   "reference_script": "कौन से hospital में जगह है? Options दिखाओ।"
+  },
+  {
+   "id": "u-draft",
+   "label": "Draft the handover",
+   "voice": "hi-IN-MadhurNeural",
+   "file": "u-draft.mp3",
+   "reference_script": "Handover draft करो। ETA बारह minute।"
+  },
+  {
+   "id": "u-send",
+   "label": "Approve and send",
+   "voice": "hi-IN-MadhurNeural",
+   "file": "u-send.mp3",
+   "reference_script": "ठीक है, भेज दो।"
+  },
+  {
+   "id": "u-correct",
+   "label": "Correct the ETA",
+   "voice": "hi-IN-MadhurNeural",
+   "file": "u-correct.mp3",
+   "reference_script": "रुको, अब पाँच minute।"
+  },
+  {
+   "id": "u-send-2",
+   "label": "Approve the revision",
+   "voice": "hi-IN-MadhurNeural",
+   "file": "u-send-2.mp3",
+   "reference_script": "हाँ, ये वाला भेज दो।"
+  },
+  {
+   "id": "u-status",
+   "label": "Ask hospital status",
+   "voice": "hi-IN-MadhurNeural",
+   "file": "u-status.mp3",
+   "reference_script": "Hospital ने confirm किया? Bay ready है?"
+  },
+  {
+   "id": "u-unclear",
+   "label": "Unclear speech under siren",
+   "voice": "hi-IN-MadhurNeural",
+   "file": "u-unclear.mp3",
+   "reference_script": "वो... उसको... हाँ वो वाला... देखो ना ज़रा।"
+  }
+ ]
+}

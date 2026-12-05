@@ -1,0 +1,23 @@
+{
+  "default": "vb-stroke",
+  "incidents": [
+    {
+      "id": "vb-stroke",
+      "label": "VB-01 · Virginia Beach stroke",
+      "short": "VB-01",
+      "scenario": "scenario/stroke.json",
+      "footage_dir": "data/footage/stroke",
+      "routes": "data/geo/routes-virginia-beach-osrm.json",
+      "instruction": "stroke"
+    },
+    {
+      "id": "goa-crash",
+      "label": "Goa · Porvorim RTA",
+      "short": "Goa",
+      "scenario": "scenario/goa-crash.json",
+      "footage_dir": "data/footage/final",
+      "routes": "data/geo/routes-goa-osrm.json",
+      "instruction": "crash"
+    }
+  ]
+}

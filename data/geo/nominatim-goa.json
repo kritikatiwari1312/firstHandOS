@@ -1,0 +1,144 @@
+{
+ "retrieved_at": "2026-12-04T16:10:59Z",
+ "endpoint": "https://nominatim.openstreetmap.org/search",
+ "licence": "Data (c) OpenStreetMap contributors, ODbL 1.0",
+ "scene": {
+  "label": "Porvorim, North Goa (fictional street address)",
+  "lat": 15.525,
+  "lon": 73.821
+ },
+ "results": {
+  "Goa Medical College Bambolim": [
+   {
+    "place_id": 382337954,
+    "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 1505956486,
+    "lat": "15.4649640",
+    "lon": "73.8619246",
+    "class": "amenity",
+    "type": "college",
+    "place_rank": 30,
+    "importance": 5.4533455405462995e-05,
+    "addresstype": "amenity",
+    "name": "Goa Medical College",
+    "display_name": "Goa Medical College, NH66, Bambolim Army Camp, Merces, Curca, Tiswadi, North Goa, Goa, 403005, India",
+    "extratags": null,
+    "boundingbox": [
+     "15.4637663",
+     "15.4665362",
+     "73.8604553",
+     "73.8659567"
+    ]
+   }
+  ],
+  "Manipal Hospital Goa Dona Paula": [
+   {
+    "place_id": 252992635,
+    "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 1019344277,
+    "lat": "15.4602159",
+    "lon": "73.8132838",
+    "class": "amenity",
+    "type": "hospital",
+    "place_rank": 30,
+    "importance": 5.4533455405462995e-05,
+    "addresstype": "amenity",
+    "name": "Manipal Goa Cancer and General Hospital",
+    "display_name": "Manipal Goa Cancer and General Hospital, Dr. E Borges Road, Aivao, Dona Paula, Panaji, Tiswadi, North Goa, Goa, 403004, India",
+    "extratags": {
+     "fax": "3048813",
+     "email": "mghgoa@manipalhealth.com",
+     "website": "https://www.manipalhospitals.com/goa/",
+     "emergency": "yes",
+     "healthcare": "hospital",
+     "healthcare:speciality": "multispeciality"
+    },
+    "boundingbox": [
+     "15.4593858",
+     "15.4608541",
+     "73.8123000",
+     "73.8142379"
+    ]
+   }
+  ],
+  "Healthway Hospitals Goa Old Goa": [
+   {
+    "place_id": 252784166,
+    "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 1349188907,
+    "lat": "15.4856145",
+    "lon": "73.9108703",
+    "class": "amenity",
+    "type": "hospital",
+    "place_rank": 30,
+    "importance": 5.4533455405462995e-05,
+    "addresstype": "amenity",
+    "name": "Healthway Hospitals",
+    "display_name": "Healthway Hospitals, NH748, Hill Town, Panelim, Goalim Moula, Tiswadi, North Goa, Goa, 403402, India",
+    "extratags": null,
+    "boundingbox": [
+     "15.4852513",
+     "15.4861483",
+     "73.9101283",
+     "73.9116329"
+    ]
+   }
+  ],
+  "Vision Multispeciality Hospital Mapusa": [
+   {
+    "place_id": 252767737,
+    "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 1209655354,
+    "lat": "15.6040460",
+    "lon": "73.8200573",
+    "class": "amenity",
+    "type": "hospital",
+    "place_rank": 30,
+    "importance": 5.4533455405462995e-05,
+    "addresstype": "amenity",
+    "name": "Vision Multispeciality Hospital",
+    "display_name": "Vision Multispeciality Hospital, Duler Ground Road, Indira Nagar, Peddem, Dhuler, Mapusa, Bardez, North Goa, Goa, 403507, India",
+    "extratags": {
+     "fax": "2256788",
+     "website": "https://visionhospitalgoa.com/"
+    },
+    "boundingbox": [
+     "15.6038331",
+     "15.6042462",
+     "73.8198584",
+     "73.8202868"
+    ]
+   }
+  ],
+  "Asilo Hospital Mapusa": [
+   {
+    "place_id": 252650106,
+    "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 1359493767,
+    "lat": "15.5900562",
+    "lon": "73.8167243",
+    "class": "amenity",
+    "type": "college",
+    "place_rank": 30,
+    "importance": 5.4533455405462995e-05,
+    "addresstype": "amenity",
+    "name": "State Institute Of Health And Family Welfare And College Of Physiotherapy",
+    "display_name": "State Institute Of Health And Family Welfare And College Of Physiotherapy, Market Road, Horta Paroquial, Rajwada, Dhuler, Mapusa, Bardez, North Goa, Goa, 403507, India",
+    "extratags": {
+     "start_date": "1875-11-06"
+    },
+    "boundingbox": [
+     "15.5894568",
+     "15.5904190",
+     "73.8163442",
+     "73.8171161"
+    ]
+   }
+  ]
+ }
+}

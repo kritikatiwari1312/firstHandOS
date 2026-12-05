@@ -1,0 +1,64 @@
+[
+ {
+  "id": "gmc",
+  "name": "Goa Medical College",
+  "short": "Goa Medical College",
+  "osm": {
+   "type": "way",
+   "id": 1505956486,
+   "tags": {}
+  },
+  "lat": 15.464964,
+  "lon": 73.8619246,
+  "display_name": "Goa Medical College, NH66, Bambolim Army Camp, Merces, Curca, Tiswadi, North Goa, Goa, 403005, India"
+ },
+ {
+  "id": "manipal-goa",
+  "name": "Manipal Goa Cancer and General Hospital",
+  "short": "Manipal Hospital Goa",
+  "osm": {
+   "type": "way",
+   "id": 1019344277,
+   "tags": {
+    "fax": "3048813",
+    "email": "mghgoa@manipalhealth.com",
+    "website": "https://www.manipalhospitals.com/goa/",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "healthcare:speciality": "multispeciality"
+   }
+  },
+  "lat": 15.4602159,
+  "lon": 73.8132838,
+  "display_name": "Manipal Goa Cancer and General Hospital, Dr. E Borges Road, Aivao, Dona Paula, Panaji, Tiswadi, North Goa, Goa, 403004, India"
+ },
+ {
+  "id": "healthway",
+  "name": "Healthway Hospitals",
+  "short": "Healthway Hospitals",
+  "osm": {
+   "type": "way",
+   "id": 1349188907,
+   "tags": {}
+  },
+  "lat": 15.4856145,
+  "lon": 73.9108703,
+  "display_name": "Healthway Hospitals, NH748, Hill Town, Panelim, Goalim Moula, Tiswadi, North Goa, Goa, 403402, India"
+ },
+ {
+  "id": "vision-mapusa",
+  "name": "Vision Multispeciality Hospital",
+  "short": "Vision Multispeciality Hospital",
+  "osm": {
+   "type": "way",
+   "id": 1209655354,
+   "tags": {
+    "fax": "2256788",
+    "website": "https://visionhospitalgoa.com/"
+   }
+  },
+  "lat": 15.604046,
+  "lon": 73.8200573,
+  "display_name": "Vision Multispeciality Hospital, Duler Ground Road, Indira Nagar, Peddem, Dhuler, Mapusa, Bardez, North Goa, Goa, 403507, India"
+ }
+]

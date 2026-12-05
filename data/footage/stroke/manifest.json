@@ -1,0 +1,255 @@
+{
+  "case": "stroke-virginia-beach",
+  "duration_seconds": 59.0,
+  "monitor_overlay": true,
+  "playlist": [
+    "final.mp4"
+  ],
+  "negative_clips": [
+    "street-normal.mp4"
+  ],
+  "clips": {
+    "final.mp4": {
+      "file": "final.mp4",
+      "label": "Stroke \u00b7 roadside \u2192 EgoEMS \u2192 simulated monitor",
+      "ai_generated": false,
+      "simulated": true,
+      "monitor_overlay": true,
+      "monitor_window": {
+        "start": 35.0,
+        "end": 59.0
+      },
+      "source_segments": [
+        {
+          "start": 0,
+          "end": 5,
+          "label": "AI-generated",
+          "generator": "Google Veo"
+        },
+        {
+          "start": 5,
+          "end": 35,
+          "label": "EgoEMS (UVA-DSA) - CC BY-SA 4.0 - cropped",
+          "attribution": "data/footage/egoems/ATTRIBUTION.md"
+        },
+        {
+          "start": 35,
+          "end": 59.0,
+          "label": "AI-generated \u00b7 simulated monitor composited \u00b7 synthetic voices",
+          "generator": "Google Veo + composite + ElevenLabs"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "arrival",
+          "t": 0,
+          "label": "Roadside arrival"
+        },
+        {
+          "id": "on_scene",
+          "t": 5,
+          "label": "On-scene care"
+        },
+        {
+          "id": "assessment",
+          "t": 15,
+          "label": "Assessment"
+        },
+        {
+          "id": "transport",
+          "t": 26,
+          "label": "Toward transport"
+        },
+        {
+          "id": "monitor",
+          "t": 35,
+          "label": "Monitor in view"
+        }
+      ],
+      "auto_snapshots": [
+        {
+          "t": 6.0,
+          "reason": "patient_assessment",
+          "why": "Patient assessment begins"
+        },
+        {
+          "t": 18.0,
+          "reason": "care_action",
+          "why": "Care in progress"
+        },
+        {
+          "t": 30.0,
+          "reason": "transport_prep",
+          "why": "Preparing for transport"
+        },
+        {
+          "t": 40.8,
+          "reason": "monitor_first_seen",
+          "why": "Simulated monitor in view"
+        },
+        {
+          "t": 43.5,
+          "reason": "monitor_read",
+          "why": "Monitor reading window"
+        }
+      ],
+      "witness_window": null,
+      "activate_after": 1.2,
+      "crew_audio_windows": [
+        {
+          "start": 0,
+          "end": 5
+        },
+        {
+          "start": 5,
+          "end": 18
+        },
+        {
+          "start": 18,
+          "end": 35
+        }
+      ],
+      "crew_audio_window": {
+        "start": 5,
+        "end": 35
+      },
+      "dialogue": [
+        {
+          "t": 41.3,
+          "end": 43.76,
+          "speaker": "medic",
+          "text": "Hey FHOS, pre-alert Virginia Beach General."
+        },
+        {
+          "t": 44.01,
+          "end": 50.61,
+          "speaker": "fhos",
+          "text": "Stroke alert. Pressure one seventy eight over one oh two. Sugar one seventeen. When was she last seen well?"
+        },
+        {
+          "t": 50.86,
+          "end": 51.92,
+          "speaker": "medic",
+          "text": "One hour ago."
+        },
+        {
+          "t": 52.17,
+          "end": 53.71,
+          "speaker": "fhos",
+          "text": "Added. Confirm to send?"
+        },
+        {
+          "t": 53.96,
+          "end": 54.79,
+          "speaker": "medic",
+          "text": "Confirm."
+        },
+        {
+          "t": 55.04,
+          "end": 55.88,
+          "speaker": "fhos",
+          "text": "Sent."
+        }
+      ]
+    },
+    "main.mp4": {
+      "file": "main.mp4",
+      "label": "Stroke \u00b7 35 s (no monitor ending)",
+      "ai_generated": false,
+      "simulated": true,
+      "monitor_overlay": false,
+      "source_segments": [
+        {
+          "start": 0,
+          "end": 5,
+          "label": "AI-generated",
+          "generator": "Google Veo"
+        },
+        {
+          "start": 5,
+          "end": 35,
+          "label": "EgoEMS (UVA-DSA) - CC BY-SA 4.0 - cropped",
+          "attribution": "data/footage/egoems/ATTRIBUTION.md"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "arrival",
+          "t": 0,
+          "label": "Roadside arrival"
+        },
+        {
+          "id": "on_scene",
+          "t": 5,
+          "label": "On-scene care"
+        },
+        {
+          "id": "assessment",
+          "t": 15,
+          "label": "Assessment"
+        },
+        {
+          "id": "transport",
+          "t": 26,
+          "label": "Toward transport"
+        }
+      ],
+      "auto_snapshots": [
+        {
+          "t": 6.0,
+          "reason": "patient_assessment",
+          "why": "Patient assessment begins"
+        },
+        {
+          "t": 18.0,
+          "reason": "care_action",
+          "why": "Care in progress"
+        },
+        {
+          "t": 30.0,
+          "reason": "transport_prep",
+          "why": "Preparing for transport"
+        }
+      ],
+      "witness_window": null,
+      "activate_after": 1.2,
+      "crew_audio_windows": [
+        {
+          "start": 5,
+          "end": 18
+        },
+        {
+          "start": 18,
+          "end": 35
+        }
+      ],
+      "crew_audio_window": {
+        "start": 5,
+        "end": 35
+      }
+    },
+    "main-noisy.mp4": {
+      "file": "main-noisy.mp4",
+      "label": "Stroke \u00b7 stress/noisy",
+      "inherits": "main.mp4",
+      "noisy": true,
+      "monitor_overlay": false
+    },
+    "street-normal.mp4": {
+      "file": "street-normal.mp4",
+      "label": "Negative \u00b7 street (must not activate)",
+      "negative": true,
+      "monitor_overlay": false,
+      "source_segments": [
+        {
+          "start": 0,
+          "end": 40,
+          "label": "AI-generated"
+        }
+      ],
+      "auto_snapshots": [],
+      "witness_window": null
+    }
+  },
+  "note": "Primary footage is final.mp4 (46 s) with simulated monitor ending. Labels and chapters come from this manifest."
+}

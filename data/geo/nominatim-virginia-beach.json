@@ -1,0 +1,86 @@
+{
+  "retrieved_at": "2026-12-04T17:57:18.469895+00:00",
+  "source": "Nominatim OpenStreetMap",
+  "licence": "ODbL",
+  "scene": {
+    "label": "Virginia Beach, VA (simulated roadside)",
+    "lat": 36.8512,
+    "lon": -75.978
+  },
+  "results": [
+    {
+      "facility_id": "vbgh",
+      "query": "Virginia Beach General Hospital, First Colonial Road, Virginia Beach",
+      "display_name": "Virginia Beach General Hospital, 1060, First Colonial Road, Linkhorn, Virginia Beach, Virginia, 23454, United States",
+      "lat": 36.8649846,
+      "lon": -76.0260852,
+      "osm_type": "way",
+      "osm_id": 48734994,
+      "extratags": {}
+    },
+    {
+      "facility_id": "princess-anne",
+      "query": "Sentara Princess Anne Hospital, Virginia Beach, VA",
+      "display_name": "Sentara Princess Anne Hospital, 2025, Glenn Mitchell Drive, Landstown, Virginia Beach, Virginia, 23456, United States",
+      "lat": 36.7762387,
+      "lon": -76.0977087,
+      "osm_type": "way",
+      "osm_id": 412279436,
+      "extratags": {
+        "phone": "+1 757 507 1000",
+        "website": "https://www.sentara.com/hospitalslocations/locations/sentara-princess-anne-hospital.aspx",
+        "operator": "Sentara",
+        "wikidata": "Q64219702",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "opening_hours": "24/7",
+        "brand:wikidata": "Q7451179",
+        "operator:wikidata": "Q7451179",
+        "operator:wikipedia": "en:Sentara Healthcare"
+      },
+      "importance": 6.555352101925716e-05
+    },
+    {
+      "facility_id": "leigh",
+      "query": "Sentara Leigh Hospital, Norfolk, VA",
+      "display_name": "Sentara Leigh Hospital, 830, Kempsville Road, Janaf, Norfolk, Virginia, 23502, United States",
+      "lat": 36.8508942,
+      "lon": -76.1899418,
+      "osm_type": "way",
+      "osm_id": 37889430,
+      "extratags": {
+        "phone": "+1 757 261 6700",
+        "website": "https://www.sentara.com/hospitalslocations/locations/sentara-leigh-hospital.aspx",
+        "operator": "Sentara",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "opening_hours": "24/7",
+        "operator:type": "private",
+        "brand:wikidata": "Q7451179",
+        "operator:wikidata": "Q7451179",
+        "operator:wikipedia": "en:Sentara Healthcare"
+      },
+      "importance": 6.96826123445032e-05
+    },
+    {
+      "facility_id": "chesapeake",
+      "query": "Chesapeake Regional Medical Center, Chesapeake, VA",
+      "display_name": "Chesapeake Regional Medical Center, 736, Battlefield Boulevard North, Essex Meadows, Greenbrier, Chesapeake, Virginia, 23320, United States",
+      "lat": 36.7481562,
+      "lon": -76.2470996,
+      "osm_type": "way",
+      "osm_id": 401000361,
+      "extratags": {
+        "phone": "+1 757 312 8121",
+        "website": "https://chesapeakeregional.com/",
+        "operator": "Chesapeake Regional Healthcare",
+        "wikidata": "Q5092876",
+        "emergency": "yes",
+        "wikipedia": "en:Chesapeake Regional Medical Center",
+        "healthcare": "hospital",
+        "opening_hours": "24/7"
+      },
+      "importance": 0.04539457909600718
+    }
+  ]
+}

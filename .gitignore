@@ -1,0 +1,15 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.sqlite
+data/frames/
+data/runs/
+node_modules/
+frontend/dist/
+cloud-env.yaml
+qa-artifacts/
+tmp/
+*.log
+.pytest_cache/

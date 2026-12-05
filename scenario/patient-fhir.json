@@ -1,0 +1,51 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "resource": {
+        "resourceType": "Patient",
+        "id": "sim-stroke-vb-01",
+        "gender": "female",
+        "birthDate": "1968-09-03",
+        "name": [{"text": "Simulated Patient VB-01"}]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Condition",
+        "id": "htn",
+        "code": {"text": "Hypertension (synthetic)"},
+        "subject": {"reference": "Patient/sim-stroke-vb-01"}
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Condition",
+        "id": "afib",
+        "code": {"text": "Atrial fibrillation (synthetic history — not a live diagnosis)"},
+        "subject": {"reference": "Patient/sim-stroke-vb-01"}
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "AllergyIntolerance",
+        "id": "nka",
+        "code": {"text": "No known allergies (synthetic)"},
+        "patient": {"reference": "Patient/sim-stroke-vb-01"}
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "MedicationStatement",
+        "id": "med-anticoag",
+        "status": "active",
+        "medicationCodeableConcept": {"text": "Apixaban (synthetic history)"},
+        "subject": {"reference": "Patient/sim-stroke-vb-01"}
+      }
+    }
+  ],
+  "meta": {
+    "tag": [{"code": "synthetic", "display": "Synthetic FHIR-style history for demo — not observed from footage"}]
+  }
+}
