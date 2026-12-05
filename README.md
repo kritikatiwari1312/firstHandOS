@@ -1,77 +1,165 @@
-# FirstHandOS
+<p align="center"><img src="docs/img/hero.png" alt="FirstHandOS: both hands on the patient, the ER already knows" width="100%"></p>
 
-**Both hands on the patient. The ER already knows.**
+<p align="center">
+<img src="https://img.shields.io/badge/Gemini-3.5%20Flash%20%2B%20Live%20API-8E75B2?logo=googlegemini&logoColor=white" alt="Gemini 3.5 Flash and Live API">
+<img src="https://img.shields.io/badge/Gemini%20Enterprise-ADK%20agent-4285F4?logo=google&logoColor=white" alt="Gemini Enterprise">
+<img src="https://img.shields.io/badge/Cloud%20Run-FastAPI%20%2B%20React-4285F4?logo=googlecloud&logoColor=white" alt="Cloud Run">
+<img src="https://img.shields.io/badge/Licence-MIT-green" alt="MIT">
+</p>
 
-An ambulance body camera feed becomes a handover report as the crew works: what was said, what the camera saw and what the monitor showed, each linked to its moment in the footage. The crew approves a numbered version, the receiving hospital acknowledges that version, and a nurse marks the bay ready. Medical and destination decisions stay with the care team.
+**The person who knows the most has no hands free to say it.**
 
-Built for Build with Google Gemini (PS02). Live: https://firsthandos-326060179175.us-central1.run.app
+FirstHandOS turns an ambulance body camera and the medic's voice into an approved hospital handover. It records what was said, what the camera saw and what the monitor showed while the crew works, sends nothing until a person says yes, and tracks which version the hospital accepted. Built for Build with Google Gemini (PS02: Voice-Driven Agentic Workflow Automation).
 
-- **See it run live:** a private copy of the recorded stroke case, no account needed.
-- **Your own recording:** sign in with Google, upload a clip or record with your webcam (up to 60 s). Optionally use your own Gemini key, which is used for that request only.
+## Try it
 
-![Architecture](demo/architecture.svg)
+**Live: [firsthandos-326060179175.us-central1.run.app](https://firsthandos-326060179175.us-central1.run.app)**
 
-## Safety rules in the code
-- A report is prepared as a draft and sent only when the crew approves that version. Approving a replaced draft is refused.
-- A late acknowledgment of an older version is rejected; the newer one stays pending.
-- Anything not heard or legibly seen stays Unknown.
+- **See it run live:** a private copy of a recorded stroke case. No account needed.
+- **Bring your own recording:** sign in with Google, then upload a clip or record on your webcam (up to 60 s). You can use your own Gemini key; it serves that one request and is not saved.
 
-## One command
+Use desktop Chrome or Edge. Do not upload real patient footage.
+
+## Three spoken sentences
+
+> **Medic:** "Pre-alert Virginia Beach General."\
+> **FHOS:** Stroke alert. Pressure 178 over 102. Sugar 117. When was she last seen well?\
+> **Medic:** "One hour ago."\
+> **FHOS:** Added. Confirm to send?\
+> **Medic:** "Confirm."\
+> **FHOS:** Sent.
+
+No forms, no typing, no phone call.
+
+## Why it matters
+
+| | |
+|---|---|
+| **It sees** | Reads the scene and the monitor from the camera, so nobody reads numbers aloud |
+| **It listens** | Pulls clinical facts out of ordinary crew talk |
+| **It asks** | Notices what is missing, such as when the patient was last seen well |
+| **It proves** | Facts link back to their moment; anything not captured stays Unknown |
+| **It waits** | Nothing is sent and nobody is rerouted until a person approves |
+| **It adapts** | Hospital on diversion? It suggests another, says why and re-alerts after approval |
+
+## See it work
+
+### The report writes itself
+
+<img src="docs/img/console.jpg" alt="Crew console with camera, live record and patient report" width="100%">
+
+| At the scene | On the monitor |
+|---|---|
+| <img src="docs/img/scene.jpg" alt="Body camera view of the patient"> | <img src="docs/img/monitor.jpg" alt="Patient monitor in the ambulance"> |
+
+*Stroke case: a simulated exercise with AI-generated opening and closing segments. See [credits](#data-and-credits).*
+
+### The hospital gets it before the doors open
+
+<p align="center"><img src="docs/img/alert.jpg" alt="Incoming patient alert at the receiving hospital" width="520"></p>
+
+<p align="center"><img src="docs/img/handover-flow.png" alt="Handover flow: capture, draft, approve, acknowledge, bay ready" width="100%"></p>
+
+In words: facts are captured with their moment, frozen into a numbered draft, sent only when the crew approves that draft, acknowledged by the hospital for that exact version, and followed by a separate bay-ready task for the nurse.
+
+### Plans change, people still decide
+
+<img src="docs/img/reroute.jpg" alt="Command center with a suggested reroute" width="100%">
+
+<p align="center"><img src="docs/img/reroute-flow.png" alt="Reroute flow: diversion, suggestion, dispatch approval, medic confirmation, new pre-alert" width="100%"></p>
+
+### Ask Gemini Enterprise
+
+Hospital and dispatch staff ask in plain words, for example "Why is MED-7 going to a different hospital?". A read-only Google ADK agent on Agent Runtime answers from the live case.
+
+<img src="docs/img/enterprise.jpg" alt="FirstHandOS operations agent answering inside Gemini Enterprise" width="100%">
+
+*Waiting time is cut from this capture.*
+
+### Your own recording
+
+<img src="docs/img/own.jpg" alt="An uploaded clip analysed into a draft report" width="100%">
+
+One Gemini request over the clip's sound and sampled frames builds the same kind of report. It is marked as a draft and never sent.
+
+## Architecture
+
+<img src="docs/img/architecture.jpg" alt="Architecture: body camera, voice and GPS to Gemini, FirstHandOS on Cloud Run, then crew, dispatch and hospital" width="100%">
+
+| Piece | Job |
+|---|---|
+| Gemini 3.5 Flash | Reads scene and monitor frames, extracts speech facts, suggests causes and reroutes |
+| Gemini Live API | Hears the medic's spoken commands in the footage |
+| Google ADK, Agent Runtime, Gemini Enterprise | Read-only operations agent for staff |
+| Cloud Run, FastAPI, React | The app, with server-sent events for live screens |
+| SQLite, Firestore, Cloud Storage | Locked case state, a mirrored copy and each sent report |
+| Whisper | Word timings for captions |
+| MapLibre, OpenStreetMap | Map and road routes |
+
+## The guarantees
+
+| Guarantee | Enforced in | Exercised by |
+|---|---|---|
+| Only the latest draft can be approved; a replaced one is refused | [`server/store.py`](server/store.py) `approve` | [`tests/test_store.py`](tests/test_store.py) |
+| A late acknowledgment of an old version leaves the newer one pending | [`server/store.py`](server/store.py) | [`tests/test_store.py`](tests/test_store.py) |
+| Retries do not create duplicates | [`server/store.py`](server/store.py) | [`tests/test_store.py`](tests/test_store.py) |
+| Unknown stays unknown | [`server/store.py`](server/store.py) | [`tests/test_store.py`](tests/test_store.py) |
+| A reroute needs dispatch approval, then the medic's confirmation | [`server/command.py`](server/command.py) | [`tests/test_command.py`](tests/test_command.py) |
+| Each visitor gets a separate case | [`server/auth.py`](server/auth.py), [`server/cases.py`](server/cases.py) | [`tests/test_guest.py`](tests/test_guest.py) |
+| Guests cannot upload | [`server/uploads.py`](server/uploads.py) | [`tests/test_upload.py`](tests/test_upload.py) |
+
+The version lock is a single-process SQLite transaction (`BEGIN IMMEDIATE`), not a distributed commit.
+
+## What it costs
+
+One 45-second clip analysed through the upload path used 14,795 input and 1,516 output tokens: about **$0.036** at the Gemini 3.5 Flash global list price read on 5 December 2026. At the same rate a 20-minute incident would be about $0.96 (an extrapolation). Live API voice, hosting, storage, maps, devices and connectivity are not included.
+
+## Run it
+
+Requirements: Python 3.11, Node and `ffmpeg`, plus a Google Cloud project with the Gemini API on the Agent Platform enabled.
 
 ```bash
-python scripts/run.py
+pip install -r requirements.txt
+npm install --prefix frontend
+cp .env.example .env      # set VERTEX_PROJECT, then: gcloud auth login
+python scripts/run.py     # http://127.0.0.1:8000
 ```
 
-Opens `http://127.0.0.1:8000` (API + built React console).
-
-- Command `/` · Console `/console` · Hospital `/hospital` · Dispatch `/dispatch` · Your own recording `/own`
-- Requires Python 3.11, Node and `ffmpeg`: `pip install -r requirements.txt`, then `npm install` in `frontend/`.
-
-Copy `.env.example` → `.env`, set `VERTEX_PROJECT` and sign in with `gcloud auth login`. For UI-only runs, set `MODEL_PROVIDER=mock`.
-
-## Dev
+Set `MODEL_PROVIDER=mock` for UI-only runs without model calls.
 
 ```bash
-# API
-python -m uvicorn server.main:app --host 127.0.0.1 --port 8000
-
-# Frontend (proxy to API)
-cd frontend && npm run dev
+python -m pytest          # 25 tests, no model calls
 ```
 
-## Tests
+| Screen | Path |
+|---|---|
+| Command center | `/` |
+| Crew console | `/console` |
+| Receiving hospital | `/hospital` |
+| Dispatch | `/dispatch` |
+| Your own recording | `/own` |
+| Share phone GPS | `/gps` |
 
-```bash
-python -m pytest
-```
+**Console.** Say "Hey FHOS" (pronounced "phos") with the earpiece on, or type the command. Chrome's speech recognition sends microphone audio to Google.
 
-Unit/API tests use `MODEL_PROVIDER=mock` and make no model calls.
+**Sign-in.** Set `DEMO_USER` / `DEMO_PASSWORD`, and/or `GOOGLE_CLIENT_ID` with `ALLOWED_EMAILS`. With none set, sign-in is off.
 
-## Demo data and credits
-Everything shown is a demonstration: no real patient, hospital, unit or capacity data.
-- Patients, units, hospital capacity, beds and diversion status are simulated.
-- Stroke incident footage `data/footage/stroke/final.mp4`: 0-5 s AI-generated (Google Veo); 5-35 s EgoEMS simulated exercise, UVA-DSA, https://uva-dsa.github.io/EgoEMS/ , CC BY-SA 4.0, cropped to one view (https://creativecommons.org/licenses/by-sa/4.0/); 35-46 s AI-generated (Google Veo) with a drawn monitor display. The edited video is shared under CC BY-SA 4.0.
+**Deploy.** `bash deploy/stage.sh <folder>`, then `gcloud run deploy firsthandos --source <folder>`. Set `FIRESTORE_DATABASE` and `GCS_BUCKET` for the mirrored copies. The operations agent deploys with `deploy/agent_engine/deploy.py`.
 
-## Console: how the live layer works
-- Say "Hey FHOS" (pronounced "phos") with the earpiece on, in Chrome or Edge, or type the same command. Chrome's speech recognition sends microphone audio to Google.
-- Video boxes and camera observations come from the vision model reading frames of the prerecorded clip ahead of playback, tracked between frames with optical flow, and cached in `data/cache/tracks/`. Speech appears from word-timed Whisper output, also cached.
-- "Possible causes" is a model suggestion from captured facts, for the clinician. It is not a diagnosis.
-- Hospital beds, CT and readiness values are sample data.
-- The last 16 s of the stroke video are AI-generated (Google Veo) with a drawn monitor. The medic and FHOS voices in it are synthetic (ElevenLabs stock voices). The app transcribes the medic's lines from the footage audio and acts on them; FHOS's spoken replies are pre-rendered.
+## Scope today
 
-## Models
-The app runs on Gemini on the Gemini Enterprise Agent Platform (`MODEL_PROVIDER=gemini`, project `autoreivs-app`): `gemini-3.5-flash` for vision and text, and the Gemini Live API (`gemini-live-2.5-flash-native-audio`) for the medic's spoken commands in the footage. Footage results are cached after the first run. Crew speech word timings come from local Whisper. Browser microphone input uses the browser's speech recognition.
+- A prototype, not clinically validated. Care and destination decisions stay with the care team; "Possible causes" is a suggestion, not a diagnosis.
+- The recorded walkthrough analyses prerecorded footage and replays cached Gemini results after the first run.
+- Patients, units, beds, capacity and diversion are synthetic. Hospital and dispatch systems are not connected.
+- Without a shared phone location, the ambulance plays back a cached road route. Phone GPS has not been tested on the road.
+- The app does not yet restore a case from Firestore after a restart.
+- Speech under sirens had one consistency check (a Hindi line gave the same words in six noise mixes); accuracy and Hinglish are not scored.
 
-## Ambulance tracking
-By default the tracker plays a cached road route back in 90 seconds. When a phone is sharing its location from `/gps` (HTTPS or localhost), the tracker shows that position, labelled "Live GPS", with a straight-line distance.
+## Data and credits
 
-## Sign-in
-Set `DEMO_USER` / `DEMO_PASSWORD` for the test account (it starts a fresh demo run), and/or `GOOGLE_CLIENT_ID` with `ALLOWED_EMAILS` for Google sign-in. With none set, sign-in is off.
-
-## Google Cloud
-- Cloud Run: `bash deploy/stage.sh <folder>`, then `gcloud run deploy firsthandos --source <folder>`.
-- Firestore holds the case state and Cloud Storage holds each sent report (`FIRESTORE_DATABASE`, `GCS_BUCKET`). The app does not yet restore a case from them after a restart.
-- Agent Runtime: `deploy/agent_engine/deploy.py` deploys a read-only operations agent that answers from the hosted app.
+- `data/footage/stroke/final.mp4`: 0-5 s AI-generated (Google Veo); 5-35 s EgoEMS simulated exercise, UVA-DSA, https://uva-dsa.github.io/EgoEMS/, CC BY-SA 4.0, cropped to one view; 35-46 s AI-generated (Google Veo) with a drawn monitor. The edited video, and the pictures of it in `docs/img/`, are shared under CC BY-SA 4.0.
+- The medic and FHOS voices in that clip are synthetic (ElevenLabs stock voices). FHOS's spoken replies are pre-rendered.
 
 ## Licence
-Code: MIT (`LICENSE`). Footage in `data/footage/`: CC BY-SA 4.0 as described above. Other components: `ThirdPartyNotice.md`.
+
+Code: [MIT](LICENSE). Footage: CC BY-SA 4.0 as above. Other notices: [ThirdPartyNotice.md](ThirdPartyNotice.md).
