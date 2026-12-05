@@ -1,17 +1,29 @@
-@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap");
 
 :root {
   --teal: #129e90;
   --teal-deep: #0c7d72;
-  --ink: #16302c;
+  --teal-soft: #b7ebe3;
+  --ink: #142824;
   --muted: #3f5652;
-  --mint: #e7f4f0;
-  --white: #ffffff;
-  --line: rgba(18, 120, 110, 0.16);
-  --font: "Manrope", system-ui, sans-serif;
-  font-family: var(--font);
+  --paper: #ffffff;
+  --mint: #e7f6f2;
+  --mint-2: #d4efe8;
+  --cream: #f3faf8;
+  --white: #fff;
+  --line: color-mix(in srgb, var(--teal) 14%, transparent);
+  --rec: #e4574a;
+  --shadow: 0 24px 60px color-mix(in srgb, #125048 14%, transparent);
+  /* SceneSafe pairing: Fraunces + Plus Jakarta / system */
+  --display: "Fraunces", "Iowan Old Style", Palatino, Georgia, serif;
+  --sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "SF Pro Text",
+    "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --gutter: clamp(1.25rem, 4vw, 3.75rem);
+  --max: 1320px;
   color: var(--ink);
-  background: var(--mint);
+  background: var(--paper);
+  font-family: var(--sans);
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
@@ -25,16 +37,12 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 76px;
 }
 
 body {
   margin: 0;
   min-width: 320px;
-  background:
-    radial-gradient(900px 420px at 88% -10%, rgba(255, 255, 255, 0.85), transparent 55%),
-    radial-gradient(700px 380px at 0% 12%, rgba(212, 239, 232, 0.9), transparent 50%),
-    #e7f4f0;
+  background: var(--paper);
 }
 
 a {
@@ -44,27 +52,35 @@ a {
 
 button,
 input,
-select {
+select,
+textarea {
   font: inherit;
 }
 
 button {
-  border: 0;
-  background: none;
   cursor: pointer;
+  background: none;
+  border: 0;
 }
 
-img {
-  display: block;
+img,
+video {
   max-width: 100%;
+  display: block;
 }
 
 ::selection {
-  background: #b7ebe3;
+  background: var(--teal-soft);
   color: var(--ink);
 }
 
 :focus-visible {
   outline: 2px solid var(--teal-deep);
   outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }

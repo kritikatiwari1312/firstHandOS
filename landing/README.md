@@ -21,6 +21,6 @@ npm run preview
 
 ## Notes
 
-- Product truth matches the live app and repo README: Capture → Draft → Approve → Acknowledge → Bay ready.
+- The page walks one private stroke case: the call, how the pieces connect, what happens on diversion, then a close and an FAQ.
 - Live product CTAs point at the Cloud Run demo.
 - This folder is marketing only; do not merge it into `frontend/`.
