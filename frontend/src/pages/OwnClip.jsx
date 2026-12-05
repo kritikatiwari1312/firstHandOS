@@ -132,7 +132,7 @@ export default function OwnClip() {
   return (
     <div className="cx ow">
       <header className="cx-top">
-        <strong>FHOS</strong>
+        <strong className="brand"><img src="/logo.png" alt="FHOS" /></strong>
         <span className="cx-patient">Your own recording</span>
         <span className={`cx-state ${busy || recording ? "on" : ""}`}>{recording ? "Recording" : busy ? `Analysing ${waited}s` : result ? mmss(time) : "Standby"}</span>
         <button type="button" onClick={signOut}>Sign out</button>

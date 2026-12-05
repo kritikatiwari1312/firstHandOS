@@ -317,7 +317,7 @@ export default function CommandCenter({ demo = true, onSignOut }) {
   return (
     <div className="cc">
       <nav className="cc-rail" aria-label="Workspaces">
-        <span className="cc-logo">F</span>
+        <img className="cc-logo" src="/mark.png" alt="FHOS" />
         <Link to="/" className="on" title="Command center"><LayoutGrid size={20} /><span>Command</span></Link>
         <Link to="/console" title="Unit console"><Video size={20} /><span>Unit</span></Link>
         <Link to="/hospital" title="Receiving desk"><HospitalIcon size={20} /><span>Receiving</span></Link>

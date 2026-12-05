@@ -38,7 +38,7 @@ export default function Login({ me, onSignedIn }) {
   return (
     <main className="lg">
       <section className="lg-card">
-        <span className="lg-logo">F</span>
+        <img className="lg-logo" src="/logo.png" alt="FHOS" />
         <h1>FirstHandOS</h1>
         <p>Both hands on the patient. The ER already knows.</p>
         {me.guest && (

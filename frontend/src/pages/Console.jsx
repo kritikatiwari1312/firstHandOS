@@ -314,7 +314,7 @@ export default function Console() {
     <div className="cx">
       <ArrivalDialog alert={alert} facility={facility} version={published?.version} />
       <header className="cx-top">
-        <strong>FHOS</strong>
+        <strong className="brand"><img src="/logo.png" alt="FHOS" /></strong>
         <span className="cx-patient">{caseData?.patient_label}</span>
         <span className={`cx-state ${live ? "on" : ""}`}>{live ? `Recording ${mmss(time)}` : "Standby"}</span>
         <a href="/hospital" target="_blank" rel="noreferrer">

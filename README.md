@@ -20,6 +20,18 @@ FirstHandOS turns an ambulance body camera and the medic's voice into an approve
 
 Use desktop Chrome or Edge. Do not upload real patient footage.
 
+## At a glance
+
+| Question | Answer | Evidence |
+|---|---|---|
+| What is it? | A voice and body-camera handover system for ambulance crews, from scene to hospital acknowledgment | [Live app](https://firsthandos-326060179175.us-central1.run.app) |
+| How is Gemini used? | Gemini 3.5 Flash for vision and extraction, Live API for spoken commands | [`server/gemini.py`](server/gemini.py), [`server/live.py`](server/live.py), [`server/uploads.py`](server/uploads.py) |
+| How is Gemini Enterprise used? | An ADK agent on Agent Runtime answers staff questions from the live case, read-only | [`deploy/agent_engine/`](deploy/agent_engine) |
+| What is new here? | One loop that sees, listens, asks for what is missing, waits for approval and tracks the accepted version | [The guarantees](#the-guarantees) |
+| Can it be tried? | Yes: a recorded case with no account, or your own clip or webcam after Google sign-in | [Try it](#try-it) |
+| Is it tested? | 25 automated tests covering version locks, rerouting, visitor isolation and upload access | [`tests/`](tests) |
+| What does it cost to run? | About $0.036 of Gemini tokens for a measured 45-second clip | [What it costs](#what-it-costs) |
+
 ## Three spoken sentences
 
 > **Medic:** "Pre-alert Virginia Beach General."\
@@ -52,7 +64,7 @@ No forms, no typing, no phone call.
 |---|---|
 | <img src="docs/img/scene.jpg" alt="Body camera view of the patient"> | <img src="docs/img/monitor.jpg" alt="Patient monitor in the ambulance"> |
 
-*Stroke case: a simulated exercise with AI-generated opening and closing segments. See [credits](#data-and-credits).*
+*Stroke case: a simulated exercise with AI-generated opening and closing segments. [Footage credits](ThirdPartyNotice.md).*
 
 ### The hospital gets it before the doors open
 
@@ -145,21 +157,3 @@ python -m pytest          # 25 tests, no model calls
 **Sign-in.** Set `DEMO_USER` / `DEMO_PASSWORD`, and/or `GOOGLE_CLIENT_ID` with `ALLOWED_EMAILS`. With none set, sign-in is off.
 
 **Deploy.** `bash deploy/stage.sh <folder>`, then `gcloud run deploy firsthandos --source <folder>`. Set `FIRESTORE_DATABASE` and `GCS_BUCKET` for the mirrored copies. The operations agent deploys with `deploy/agent_engine/deploy.py`.
-
-## Scope today
-
-- A prototype, not clinically validated. Care and destination decisions stay with the care team; "Possible causes" is a suggestion, not a diagnosis.
-- The recorded walkthrough analyses prerecorded footage and replays cached Gemini results after the first run.
-- Patients, units, beds, capacity and diversion are synthetic. Hospital and dispatch systems are not connected.
-- Without a shared phone location, the ambulance plays back a cached road route. Phone GPS has not been tested on the road.
-- The app does not yet restore a case from Firestore after a restart.
-- Speech under sirens had one consistency check (a Hindi line gave the same words in six noise mixes); accuracy and Hinglish are not scored.
-
-## Data and credits
-
-- `data/footage/stroke/final.mp4`: 0-5 s AI-generated (Google Veo); 5-35 s EgoEMS simulated exercise, UVA-DSA, https://uva-dsa.github.io/EgoEMS/, CC BY-SA 4.0, cropped to one view; 35-46 s AI-generated (Google Veo) with a drawn monitor. The edited video, and the pictures of it in `docs/img/`, are shared under CC BY-SA 4.0.
-- The medic and FHOS voices in that clip are synthetic (ElevenLabs stock voices). FHOS's spoken replies are pre-rendered.
-
-## Licence
-
-Code: [MIT](LICENSE). Footage: CC BY-SA 4.0 as above. Other notices: [ThirdPartyNotice.md](ThirdPartyNotice.md).
