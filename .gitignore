@@ -13,3 +13,6 @@ qa-artifacts/
 tmp/
 *.log
 .pytest_cache/
+
+# Landing marketing site
+landing/dist/
