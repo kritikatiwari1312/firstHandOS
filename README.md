@@ -13,6 +13,7 @@ FirstHandOS turns an ambulance body camera and the medic's voice into an approve
 
 ## Try it
 
+**Marketing landing (local):** see [`landing/`](landing/) — `cd landing && npm install && npm run dev`
 
 **Live: [firsthandos-326060179175.us-central1.run.app](https://firsthandos-326060179175.us-central1.run.app)**
 
