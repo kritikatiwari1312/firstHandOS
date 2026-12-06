@@ -1,3 +1,4 @@
+"""Token usage per model call. Counts are measured; no price table is kept."""
 from __future__ import annotations
 
 from typing import Any

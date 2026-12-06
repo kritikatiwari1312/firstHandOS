@@ -111,6 +111,8 @@ One Gemini request over the clip's sound and sampled frames builds the same kind
 | Whisper | Word timings for captions |
 | MapLibre, OpenStreetMap | Map and road routes |
 
+Code map and design decisions: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
+
 ## The guarantees
 
 | Guarantee | Enforced in | Exercised by |

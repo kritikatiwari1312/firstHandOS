@@ -1,3 +1,4 @@
+"""Settings read from the environment (.env). MODEL_PROVIDER=mock turns model calls off for tests."""
 from __future__ import annotations
 
 import os
